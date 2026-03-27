@@ -1,0 +1,14 @@
+# 后端
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# 模型缓存（非常重要，不要上传几个GB的模型）
+backend/models/
+.cache/
